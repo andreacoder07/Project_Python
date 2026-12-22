@@ -1,0 +1,6 @@
+a=float(input("Bilangan pertama:"))
+b=float(input("Bilangan kedua:"))
+print(f"{a} + {b} = {a+b}")
+print(f"{a} - {b} = {a-b}")
+print(f"{a} * {b} = {a*b}")
+print(f"{a} / {b} = {a/b}")
